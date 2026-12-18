@@ -5,8 +5,8 @@ Built and verified against a **Checkme O2 Max** (advertises as `O2M xxxxxx`) and
 (advertises as `Band-WU xxxx`); other devices speaking the same "Oxy" protocol (O2Ring, Checkme O2, SleepU, WearO2,
 KidsO2, BabyO2, Oxylink) are matched by name but untested.
 
-Uses [bleak](https://github.com/hbldh/bleak), so it runs on **Linux** (BlueZ) and **Windows** (WinRT), and should
-work on macOS.
+Uses [bleak](https://github.com/hbldh/bleak), so it runs on **Linux** (BlueZ), **Windows** (WinRT) and **macOS**
+(CoreBluetooth; verified there with the Checkme O2 Ultra).
 
 ## Install
 
